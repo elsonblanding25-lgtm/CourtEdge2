@@ -1892,16 +1892,16 @@
   {
     "team": "LMU",
     "espnTeamId": "2351",
-    "gamesPlayed": 6,
-    "offTO": 15.9,
-    "defTOForced": 14.8,
-    "offEFG": 54.8,
-    "defEFGAllowed": 48.4,
-    "offORB": 32,
-    "defORBAllowed": 25,
-    "offFTR": 23.8,
-    "defFTRAllowed": 33.6,
-    "pace": 68
+    "gamesPlayed": 7,
+    "offTO": 16.8,
+    "defTOForced": 14.5,
+    "offEFG": 52.8,
+    "defEFGAllowed": 49,
+    "offORB": 35.9,
+    "defORBAllowed": 26.8,
+    "offFTR": 24.1,
+    "defFTRAllowed": 35,
+    "pace": 68.5
   },
   {
     "team": "Long Beach St",
@@ -4174,16 +4174,16 @@
   {
     "team": "UC San Diego",
     "espnTeamId": "28",
-    "gamesPlayed": 4,
-    "offTO": 15.6,
-    "defTOForced": 15.9,
-    "offEFG": 54.4,
-    "defEFGAllowed": 65.1,
-    "offORB": 30.2,
-    "defORBAllowed": 34.5,
-    "offFTR": 32.4,
-    "defFTRAllowed": 42.4,
-    "pace": 72.9
+    "gamesPlayed": 5,
+    "offTO": 15,
+    "defTOForced": 17.1,
+    "offEFG": 54,
+    "defEFGAllowed": 59.8,
+    "offORB": 31.6,
+    "defORBAllowed": 39.9,
+    "offFTR": 34.5,
+    "defFTRAllowed": 38.6,
+    "pace": 72.7
   },
   {
     "team": "UCF",
