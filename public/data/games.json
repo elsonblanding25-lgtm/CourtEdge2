@@ -29835,13 +29835,15 @@
     "marketSpread": null,
     "awayML": null,
     "homeML": null,
-    "awayScore": null,
-    "homeScore": null,
-    "status": "live",
+    "awayScore": 77,
+    "homeScore": 84,
+    "status": "final",
     "espnAwayTeamId": "2351",
     "espnHomeTeamId": "28",
     "startTime": "2026-11-29T03:00:00.000Z",
-    "time": "21:00"
+    "time": "21:00",
+    "actualMargin": 7,
+    "evaluationStatus": "no-pregame-prediction"
   },
   {
     "id": "espn-401920536",
