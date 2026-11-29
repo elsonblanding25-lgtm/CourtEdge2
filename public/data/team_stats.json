@@ -674,16 +674,16 @@
   {
     "team": "Colgate",
     "espnTeamId": "2142",
-    "gamesPlayed": 5,
-    "offTO": 17.8,
-    "defTOForced": 13.6,
-    "offEFG": 49.7,
-    "defEFGAllowed": 45.7,
-    "offORB": 32.3,
-    "defORBAllowed": 30.9,
-    "offFTR": 11.3,
-    "defFTRAllowed": 26.8,
-    "pace": 64.9
+    "gamesPlayed": 6,
+    "offTO": 18.2,
+    "defTOForced": 13.5,
+    "offEFG": 49,
+    "defEFGAllowed": 45.3,
+    "offORB": 35.6,
+    "defORBAllowed": 30.5,
+    "offFTR": 15.2,
+    "defFTRAllowed": 25.3,
+    "pace": 63
   },
   {
     "team": "Colorado",
@@ -2200,16 +2200,16 @@
   {
     "team": "Merrimack",
     "espnTeamId": "2771",
-    "gamesPlayed": 5,
-    "offTO": 15.8,
-    "defTOForced": 23.7,
-    "offEFG": 52.3,
-    "defEFGAllowed": 50.6,
-    "offORB": 27.4,
-    "defORBAllowed": 44.8,
-    "offFTR": 28.2,
-    "defFTRAllowed": 28,
-    "pace": 61.2
+    "gamesPlayed": 6,
+    "offTO": 15.3,
+    "defTOForced": 23.3,
+    "offEFG": 50.8,
+    "defEFGAllowed": 49.7,
+    "offORB": 27.6,
+    "defORBAllowed": 46.3,
+    "offFTR": 26.3,
+    "defFTRAllowed": 29.7,
+    "pace": 60
   },
   {
     "team": "Miami",
