@@ -30867,9 +30867,9 @@
     "marketSpread": null,
     "awayML": null,
     "homeML": null,
-    "awayScore": null,
-    "homeScore": null,
-    "status": "live",
+    "awayScore": 62,
+    "homeScore": 47,
+    "status": "final",
     "espnAwayTeamId": "249",
     "espnHomeTeamId": "2181",
     "startTime": "2026-11-29T23:30:00.000Z",
@@ -30880,7 +30880,9 @@
     "latestMarket": null,
     "marketHistory": [],
     "edge": null,
-    "confidence": null
+    "confidence": null,
+    "actualMargin": -15,
+    "evaluationStatus": "no-pregame-prediction"
   },
   {
     "id": "espn-401925898",
@@ -30897,13 +30899,15 @@
     "marketSpread": null,
     "awayML": null,
     "homeML": null,
-    "awayScore": null,
-    "homeScore": null,
-    "status": "live",
+    "awayScore": 59,
+    "homeScore": 68,
+    "status": "final",
     "espnAwayTeamId": "2450",
     "espnHomeTeamId": "264",
     "startTime": "2026-11-30T00:30:00.000Z",
-    "time": "18:30"
+    "time": "18:30",
+    "actualMargin": 9,
+    "evaluationStatus": "no-pregame-prediction"
   },
   {
     "id": "espn-401911348",
@@ -30920,13 +30924,15 @@
     "marketSpread": null,
     "awayML": null,
     "homeML": null,
-    "awayScore": null,
-    "homeScore": null,
-    "status": "live",
+    "awayScore": 71,
+    "homeScore": 91,
+    "status": "final",
     "espnAwayTeamId": "2916",
     "espnHomeTeamId": "2253",
     "startTime": "2026-11-30T01:00:00.000Z",
-    "time": "19:00"
+    "time": "19:00",
+    "actualMargin": 20,
+    "evaluationStatus": "no-pregame-prediction"
   },
   {
     "id": "espn-401920687",
