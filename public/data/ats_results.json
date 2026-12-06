@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:29:40.455Z",
+  "generatedAt": "2026-12-06T02:20:59.801Z",
   "methodology": "First observed pregame model/market pair, fixed side and line; final score grading. No retrospective ATS picks.",
   "wins": 0,
   "losses": 0,
@@ -7,7 +7,7 @@
   "pending": 0,
   "noEdge": 0,
   "void": 0,
-  "gamesWithMarket": 417,
+  "gamesWithMarket": 431,
   "gamesWithModel": 0,
   "picks": [],
   "graded": 0,
