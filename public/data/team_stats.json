@@ -72,16 +72,16 @@
   {
     "team": "Alabama St",
     "espnTeamId": "2011",
-    "gamesPlayed": 3,
-    "offTO": 16.7,
-    "defTOForced": 15.8,
-    "offEFG": 50,
-    "defEFGAllowed": 56.7,
-    "offORB": 22.4,
-    "defORBAllowed": 37.8,
-    "offFTR": 21.2,
-    "defFTRAllowed": 46.6,
-    "pace": 65.7
+    "gamesPlayed": 4,
+    "offTO": 19.7,
+    "defTOForced": 16.6,
+    "offEFG": 47.2,
+    "defEFGAllowed": 57.6,
+    "offORB": 22.7,
+    "defORBAllowed": 41,
+    "offFTR": 27.2,
+    "defFTRAllowed": 53.8,
+    "pace": 65.3
   },
   {
     "team": "Alcorn St",
@@ -2872,16 +2872,16 @@
   {
     "team": "Oklahoma",
     "espnTeamId": "201",
-    "gamesPlayed": 8,
-    "offTO": 13.1,
-    "defTOForced": 18.2,
-    "offEFG": 50.8,
-    "defEFGAllowed": 49.6,
-    "offORB": 27.8,
-    "defORBAllowed": 29.3,
-    "offFTR": 32.5,
-    "defFTRAllowed": 26.3,
-    "pace": 65.7
+    "gamesPlayed": 9,
+    "offTO": 13.8,
+    "defTOForced": 19.4,
+    "offEFG": 51.7,
+    "defEFGAllowed": 48.4,
+    "offORB": 29.9,
+    "defORBAllowed": 28.7,
+    "offFTR": 36.7,
+    "defFTRAllowed": 28.5,
+    "pace": 65.5
   },
   {
     "team": "Oklahoma St",
