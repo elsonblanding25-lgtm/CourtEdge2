@@ -58455,9 +58455,9 @@
     "marketSpread": -1.5,
     "awayML": 109,
     "homeML": -132,
-    "awayScore": null,
-    "homeScore": null,
-    "status": "scheduled",
+    "awayScore": 67,
+    "homeScore": 63,
+    "status": "final",
     "espnAwayTeamId": "2429",
     "espnHomeTeamId": "82",
     "startTime": "2026-12-18T17:00:00.000Z",
@@ -58486,7 +58486,9 @@
       "awayPrice": -109
     },
     "oddsBook": "DraftKings",
-    "oddsCapturedAt": "2026-12-17T22:48:38.770Z"
+    "oddsCapturedAt": "2026-12-17T22:48:38.770Z",
+    "actualMargin": -4,
+    "evaluationStatus": "no-pregame-prediction"
   },
   {
     "id": "espn-401911235",
@@ -58505,7 +58507,7 @@
     "homeML": -138,
     "awayScore": null,
     "homeScore": null,
-    "status": "scheduled",
+    "status": "live",
     "espnAwayTeamId": "2226",
     "espnHomeTeamId": "2350",
     "startTime": "2026-12-18T19:00:00.000Z",
@@ -58586,14 +58588,21 @@
         "book": "DraftKings",
         "homePrice": -114,
         "awayPrice": -106
+      },
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -4.5,
+        "book": "DraftKings",
+        "homePrice": -108,
+        "awayPrice": -112
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
+      "capturedAt": "2026-12-18T20:35:58.952Z",
       "homeHandicap": -4.5,
       "book": "DraftKings",
-      "homePrice": -114,
-      "awayPrice": -106
+      "homePrice": -108,
+      "awayPrice": -112
     },
     "oddsBook": "DraftKings",
     "oddsCapturedAt": "2026-12-17T22:48:38.770Z"
@@ -58641,14 +58650,21 @@
         "book": "DraftKings",
         "homePrice": -107,
         "awayPrice": -113
+      },
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -38.5,
+        "book": "DraftKings",
+        "homePrice": -114,
+        "awayPrice": -106
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
-      "homeHandicap": -39.5,
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -38.5,
       "book": "DraftKings",
-      "homePrice": -107,
-      "awayPrice": -113
+      "homePrice": -114,
+      "awayPrice": -106
     },
     "oddsBook": "DraftKings",
     "oddsCapturedAt": "2026-12-17T22:48:38.770Z"
@@ -58703,14 +58719,21 @@
         "book": "DraftKings",
         "homePrice": -109,
         "awayPrice": -111
+      },
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -8.5,
+        "book": "DraftKings",
+        "homePrice": -114,
+        "awayPrice": -106
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
-      "homeHandicap": -9.5,
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -8.5,
       "book": "DraftKings",
-      "homePrice": -109,
-      "awayPrice": -111
+      "homePrice": -114,
+      "awayPrice": -106
     },
     "oddsBook": "DraftKings",
     "oddsCapturedAt": "2026-12-17T22:48:38.770Z"
@@ -58758,11 +58781,18 @@
         "book": "DraftKings",
         "homePrice": -116,
         "awayPrice": -105
+      },
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -11.5,
+        "book": "DraftKings",
+        "homePrice": -116,
+        "awayPrice": -105
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
-      "homeHandicap": -10.5,
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -11.5,
       "book": "DraftKings",
       "homePrice": -116,
       "awayPrice": -105
@@ -58836,14 +58866,21 @@
         "book": "DraftKings",
         "homePrice": -107,
         "awayPrice": -113
+      },
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -2.5,
+        "book": "DraftKings",
+        "homePrice": -116,
+        "awayPrice": -104
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
+      "capturedAt": "2026-12-18T20:35:58.952Z",
       "homeHandicap": -2.5,
       "book": "DraftKings",
-      "homePrice": -107,
-      "awayPrice": -113
+      "homePrice": -116,
+      "awayPrice": -104
     },
     "oddsBook": "BetOnline.ag",
     "oddsCapturedAt": "2026-12-18T02:18:57.286Z"
@@ -58891,14 +58928,21 @@
         "book": "DraftKings",
         "homePrice": -105,
         "awayPrice": -115
+      },
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -20.5,
+        "book": "DraftKings",
+        "homePrice": -110,
+        "awayPrice": -110
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
+      "capturedAt": "2026-12-18T20:35:58.952Z",
       "homeHandicap": -20.5,
       "book": "DraftKings",
-      "homePrice": -105,
-      "awayPrice": -115
+      "homePrice": -110,
+      "awayPrice": -110
     },
     "oddsBook": "DraftKings",
     "oddsCapturedAt": "2026-12-18T02:18:57.286Z"
@@ -58942,7 +58986,7 @@
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
+      "capturedAt": "2026-12-18T20:35:58.952Z",
       "homeHandicap": -12.5,
       "book": "DraftKings",
       "homePrice": -110,
@@ -58990,7 +59034,7 @@
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
+      "capturedAt": "2026-12-18T20:35:58.952Z",
       "homeHandicap": -4.5,
       "book": "DraftKings",
       "homePrice": -108,
@@ -59042,14 +59086,21 @@
         "book": "DraftKings",
         "homePrice": -116,
         "awayPrice": -104
+      },
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -12.5,
+        "book": "DraftKings",
+        "homePrice": -107,
+        "awayPrice": -113
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
-      "homeHandicap": -11.5,
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -12.5,
       "book": "DraftKings",
-      "homePrice": -116,
-      "awayPrice": -104
+      "homePrice": -107,
+      "awayPrice": -113
     },
     "oddsBook": "DraftKings",
     "oddsCapturedAt": "2026-12-18T02:18:57.286Z"
@@ -59097,14 +59148,21 @@
         "book": "DraftKings",
         "homePrice": -104,
         "awayPrice": -116
+      },
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -4.5,
+        "book": "DraftKings",
+        "homePrice": -118,
+        "awayPrice": -102
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
-      "homeHandicap": -5.5,
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -4.5,
       "book": "DraftKings",
-      "homePrice": -104,
-      "awayPrice": -116
+      "homePrice": -118,
+      "awayPrice": -102
     },
     "oddsBook": "BetOnline.ag",
     "oddsCapturedAt": "2026-12-18T02:18:57.286Z"
@@ -59152,14 +59210,21 @@
         "book": "DraftKings",
         "homePrice": -105,
         "awayPrice": -115
+      },
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": 1.5,
+        "book": "DraftKings",
+        "homePrice": -120,
+        "awayPrice": -101
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
+      "capturedAt": "2026-12-18T20:35:58.952Z",
       "homeHandicap": 1.5,
       "book": "DraftKings",
-      "homePrice": -105,
-      "awayPrice": -115
+      "homePrice": -120,
+      "awayPrice": -101
     },
     "oddsBook": "BetOnline.ag",
     "oddsCapturedAt": "2026-12-18T02:18:57.286Z"
@@ -59207,14 +59272,21 @@
         "book": "DraftKings",
         "homePrice": -122,
         "awayPrice": 101
+      },
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": 1.5,
+        "book": "DraftKings",
+        "homePrice": -111,
+        "awayPrice": -109
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
+      "capturedAt": "2026-12-18T20:35:58.952Z",
       "homeHandicap": 1.5,
       "book": "DraftKings",
-      "homePrice": -122,
-      "awayPrice": 101
+      "homePrice": -111,
+      "awayPrice": -109
     },
     "oddsBook": "DraftKings",
     "oddsCapturedAt": "2026-12-18T02:18:57.286Z"
@@ -59285,14 +59357,21 @@
         "book": "DraftKings",
         "homePrice": -110,
         "awayPrice": -110
+      },
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -12.5,
+        "book": "DraftKings",
+        "homePrice": -112,
+        "awayPrice": -108
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
-      "homeHandicap": -13.5,
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -12.5,
       "book": "DraftKings",
-      "homePrice": -110,
-      "awayPrice": -110
+      "homePrice": -112,
+      "awayPrice": -108
     },
     "oddsBook": "BetOnline.ag",
     "oddsCapturedAt": "2026-12-18T02:18:57.286Z"
@@ -59340,14 +59419,21 @@
         "book": "DraftKings",
         "homePrice": -112,
         "awayPrice": -108
+      },
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -7.5,
+        "book": "DraftKings",
+        "homePrice": -107,
+        "awayPrice": -113
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
+      "capturedAt": "2026-12-18T20:35:58.952Z",
       "homeHandicap": -7.5,
       "book": "DraftKings",
-      "homePrice": -112,
-      "awayPrice": -108
+      "homePrice": -107,
+      "awayPrice": -113
     },
     "oddsBook": "DraftKings",
     "oddsCapturedAt": "2026-12-18T02:18:57.286Z"
@@ -59391,7 +59477,7 @@
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
+      "capturedAt": "2026-12-18T20:35:58.952Z",
       "homeHandicap": -4.5,
       "book": "DraftKings",
       "homePrice": -107,
@@ -59439,7 +59525,7 @@
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
+      "capturedAt": "2026-12-18T20:35:58.952Z",
       "homeHandicap": -7.5,
       "book": "DraftKings",
       "homePrice": -111,
@@ -59477,14 +59563,21 @@
         "book": "DraftKings",
         "homePrice": -109,
         "awayPrice": -111
+      },
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": 2.5,
+        "book": "DraftKings",
+        "homePrice": -115,
+        "awayPrice": -105
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
+      "capturedAt": "2026-12-18T20:35:58.952Z",
       "homeHandicap": 2.5,
       "book": "DraftKings",
-      "homePrice": -109,
-      "awayPrice": -111
+      "homePrice": -115,
+      "awayPrice": -105
     },
     "oddsBook": "DraftKings",
     "oddsCapturedAt": "2026-12-18T02:18:57.286Z"
@@ -59535,7 +59628,7 @@
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
+      "capturedAt": "2026-12-18T20:35:58.952Z",
       "homeHandicap": -13.5,
       "book": "DraftKings",
       "homePrice": -109,
@@ -59587,14 +59680,21 @@
         "book": "DraftKings",
         "homePrice": -108,
         "awayPrice": -112
+      },
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -10.5,
+        "book": "DraftKings",
+        "homePrice": -103,
+        "awayPrice": -117
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
-      "homeHandicap": -9.5,
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -10.5,
       "book": "DraftKings",
-      "homePrice": -108,
-      "awayPrice": -112
+      "homePrice": -103,
+      "awayPrice": -117
     },
     "oddsBook": "BetOnline.ag",
     "oddsCapturedAt": "2026-12-18T02:18:57.286Z"
@@ -59645,7 +59745,7 @@
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
+      "capturedAt": "2026-12-18T20:35:58.952Z",
       "homeHandicap": 3.5,
       "book": "DraftKings",
       "homePrice": -114,
@@ -59713,14 +59813,21 @@
         "book": "DraftKings",
         "homePrice": -107,
         "awayPrice": -112
+      },
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -21.5,
+        "book": "DraftKings",
+        "homePrice": -105,
+        "awayPrice": -116
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
+      "capturedAt": "2026-12-18T20:35:58.952Z",
       "homeHandicap": -21.5,
       "book": "DraftKings",
-      "homePrice": -107,
-      "awayPrice": -112
+      "homePrice": -105,
+      "awayPrice": -116
     },
     "oddsBook": "DraftKings",
     "oddsCapturedAt": "2026-12-18T09:35:48.653Z"
@@ -59757,7 +59864,7 @@
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
+      "capturedAt": "2026-12-18T20:35:58.952Z",
       "homeHandicap": -11.5,
       "book": "DraftKings",
       "homePrice": -110,
@@ -59805,7 +59912,7 @@
       }
     ],
     "latestMarket": {
-      "capturedAt": "2026-12-18T16:14:46.633Z",
+      "capturedAt": "2026-12-18T20:35:58.952Z",
       "homeHandicap": -14.5,
       "book": "DraftKings",
       "homePrice": -106,
@@ -59848,8 +59955,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "Georgetown",
+    "marketSpread": -3,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -59858,7 +59965,25 @@
     "espnAwayTeamId": "2550",
     "espnHomeTeamId": "46",
     "startTime": "2026-12-19T17:00:00.000Z",
-    "time": "11:00"
+    "time": "11:00",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -3,
+        "book": "LowVig.ag",
+        "homePrice": -111,
+        "awayPrice": -101
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -3,
+      "book": "LowVig.ag",
+      "homePrice": -111,
+      "awayPrice": -101
+    },
+    "oddsBook": "LowVig.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401911268",
@@ -59940,8 +60065,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "Murray St",
+    "marketSpread": -15,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -59950,7 +60075,25 @@
     "espnAwayTeamId": "93",
     "espnHomeTeamId": "282",
     "startTime": "2026-12-19T18:00:00.000Z",
-    "time": "12:00"
+    "time": "12:00",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": 15,
+        "book": "BetOnline.ag",
+        "homePrice": -110,
+        "awayPrice": -110
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": 15,
+      "book": "BetOnline.ag",
+      "homePrice": -110,
+      "awayPrice": -110
+    },
+    "oddsBook": "BetOnline.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401921189",
@@ -59963,8 +60106,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "Penn",
+    "marketSpread": -9.5,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -59973,7 +60116,25 @@
     "espnAwayTeamId": "2405",
     "espnHomeTeamId": "219",
     "startTime": "2026-12-19T18:00:00.000Z",
-    "time": "12:00"
+    "time": "12:00",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -9.5,
+        "book": "LowVig.ag",
+        "homePrice": -114,
+        "awayPrice": 102
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -9.5,
+      "book": "LowVig.ag",
+      "homePrice": -114,
+      "awayPrice": 102
+    },
+    "oddsBook": "LowVig.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401920068",
@@ -59986,8 +60147,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "Rhode Island",
+    "marketSpread": -3.5,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -59996,7 +60157,25 @@
     "espnAwayTeamId": "227",
     "espnHomeTeamId": "111",
     "startTime": "2026-12-19T18:00:00.000Z",
-    "time": "12:00"
+    "time": "12:00",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": 3.5,
+        "book": "BetOnline.ag",
+        "homePrice": -105,
+        "awayPrice": -115
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": 3.5,
+      "book": "BetOnline.ag",
+      "homePrice": -105,
+      "awayPrice": -115
+    },
+    "oddsBook": "BetOnline.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401916301",
@@ -60009,17 +60188,35 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
-    "awayML": null,
-    "homeML": null,
+    "marketFavorite": "Maryland",
+    "marketSpread": -4.5,
+    "awayML": 157,
+    "homeML": -190,
     "awayScore": null,
     "homeScore": null,
     "status": "scheduled",
     "espnAwayTeamId": "2579",
     "espnHomeTeamId": "120",
     "startTime": "2026-12-19T18:00:00.000Z",
-    "time": "12:00"
+    "time": "12:00",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -4.5,
+        "book": "DraftKings",
+        "homePrice": -113,
+        "awayPrice": -107
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -4.5,
+      "book": "DraftKings",
+      "homePrice": -113,
+      "awayPrice": -107
+    },
+    "oddsBook": "DraftKings",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401911825",
@@ -60032,8 +60229,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "Tennessee Tech",
+    "marketSpread": -12,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -60042,7 +60239,25 @@
     "espnAwayTeamId": "2635",
     "espnHomeTeamId": "2643",
     "startTime": "2026-12-19T18:00:00.000Z",
-    "time": "12:00"
+    "time": "12:00",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": 12,
+        "book": "BetOnline.ag",
+        "homePrice": -105,
+        "awayPrice": -115
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": 12,
+      "book": "BetOnline.ag",
+      "homePrice": -105,
+      "awayPrice": -115
+    },
+    "oddsBook": "BetOnline.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401911059",
@@ -60078,8 +60293,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "Miami OH",
+    "marketSpread": -12,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -60088,7 +60303,25 @@
     "espnAwayTeamId": "2050",
     "espnHomeTeamId": "193",
     "startTime": "2026-12-19T18:00:00.000Z",
-    "time": "12:00"
+    "time": "12:00",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -12,
+        "book": "BetOnline.ag",
+        "homePrice": -110,
+        "awayPrice": -110
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -12,
+      "book": "BetOnline.ag",
+      "homePrice": -110,
+      "awayPrice": -110
+    },
+    "oddsBook": "BetOnline.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401918954",
@@ -60101,8 +60334,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "Louisville",
+    "marketSpread": -23,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -60111,7 +60344,25 @@
     "espnAwayTeamId": "2199",
     "espnHomeTeamId": "97",
     "startTime": "2026-12-19T18:30:00.000Z",
-    "time": "12:30"
+    "time": "12:30",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -23,
+        "book": "BetOnline.ag",
+        "homePrice": -115,
+        "awayPrice": -105
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -23,
+      "book": "BetOnline.ag",
+      "homePrice": -115,
+      "awayPrice": -105
+    },
+    "oddsBook": "BetOnline.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401925861",
@@ -60125,7 +60376,7 @@
     "modelSpread": null,
     "modelVersion": null,
     "marketFavorite": null,
-    "marketSpread": null,
+    "marketSpread": 0,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -60134,7 +60385,25 @@
     "espnAwayTeamId": "2750",
     "espnHomeTeamId": "218",
     "startTime": "2026-12-19T19:00:00.000Z",
-    "time": "13:00"
+    "time": "13:00",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": 0,
+        "book": "LowVig.ag",
+        "homePrice": -106,
+        "awayPrice": -106
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": 0,
+      "book": "LowVig.ag",
+      "homePrice": -106,
+      "awayPrice": -106
+    },
+    "oddsBook": "LowVig.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401925843",
@@ -60285,8 +60554,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "Chattanooga",
+    "marketSpread": -4,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -60295,7 +60564,25 @@
     "espnAwayTeamId": "2382",
     "espnHomeTeamId": "236",
     "startTime": "2026-12-19T19:00:00.000Z",
-    "time": "13:00"
+    "time": "13:00",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -4,
+        "book": "BetOnline.ag",
+        "homePrice": -110,
+        "awayPrice": -110
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -4,
+      "book": "BetOnline.ag",
+      "homePrice": -110,
+      "awayPrice": -110
+    },
+    "oddsBook": "BetOnline.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401911057",
@@ -60308,8 +60595,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "Ohio",
+    "marketSpread": -6.5,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -60318,7 +60605,25 @@
     "espnAwayTeamId": "2084",
     "espnHomeTeamId": "195",
     "startTime": "2026-12-19T19:00:00.000Z",
-    "time": "13:00"
+    "time": "13:00",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -6.5,
+        "book": "BetOnline.ag",
+        "homePrice": -111,
+        "awayPrice": -109
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -6.5,
+      "book": "BetOnline.ag",
+      "homePrice": -111,
+      "awayPrice": -109
+    },
+    "oddsBook": "BetOnline.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401911056",
@@ -60331,8 +60636,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "Akron",
+    "marketSpread": -9,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -60341,7 +60646,25 @@
     "espnAwayTeamId": "189",
     "espnHomeTeamId": "2006",
     "startTime": "2026-12-19T19:00:00.000Z",
-    "time": "13:00"
+    "time": "13:00",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -9,
+        "book": "BetOnline.ag",
+        "homePrice": -115,
+        "awayPrice": -105
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -9,
+      "book": "BetOnline.ag",
+      "homePrice": -115,
+      "awayPrice": -105
+    },
+    "oddsBook": "BetOnline.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401929203",
@@ -60400,17 +60723,35 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
-    "awayML": null,
-    "homeML": null,
+    "marketFavorite": "Kentucky",
+    "marketSpread": -1.5,
+    "awayML": 101,
+    "homeML": -122,
     "awayScore": null,
     "homeScore": null,
     "status": "scheduled",
     "espnAwayTeamId": "153",
     "espnHomeTeamId": "96",
     "startTime": "2026-12-19T19:30:00.000Z",
-    "time": "13:30"
+    "time": "13:30",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -1.5,
+        "book": "DraftKings",
+        "homePrice": -108,
+        "awayPrice": -112
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -1.5,
+      "book": "DraftKings",
+      "homePrice": -108,
+      "awayPrice": -112
+    },
+    "oddsBook": "DraftKings",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401922052",
@@ -60446,8 +60787,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "Rice",
+    "marketSpread": -1.5,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -60456,7 +60797,25 @@
     "espnAwayTeamId": "242",
     "espnHomeTeamId": "2172",
     "startTime": "2026-12-19T20:00:00.000Z",
-    "time": "14:00"
+    "time": "14:00",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": 1.5,
+        "book": "BetOnline.ag",
+        "homePrice": -115,
+        "awayPrice": -105
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": 1.5,
+      "book": "BetOnline.ag",
+      "homePrice": -115,
+      "awayPrice": -105
+    },
+    "oddsBook": "BetOnline.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401921015",
@@ -60469,8 +60828,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "Kansas City",
+    "marketSpread": -5.5,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -60479,7 +60838,25 @@
     "espnAwayTeamId": "2815",
     "espnHomeTeamId": "140",
     "startTime": "2026-12-19T20:00:00.000Z",
-    "time": "14:00"
+    "time": "14:00",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -5.5,
+        "book": "BetOnline.ag",
+        "homePrice": -120,
+        "awayPrice": 100
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -5.5,
+      "book": "BetOnline.ag",
+      "homePrice": -120,
+      "awayPrice": 100
+    },
+    "oddsBook": "BetOnline.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401920919",
@@ -60492,8 +60869,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "N Illinois",
+    "marketSpread": -14,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -60502,7 +60879,25 @@
     "espnAwayTeamId": "2197",
     "espnHomeTeamId": "2459",
     "startTime": "2026-12-19T20:00:00.000Z",
-    "time": "14:00"
+    "time": "14:00",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -14,
+        "book": "BetOnline.ag",
+        "homePrice": -110,
+        "awayPrice": -110
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -14,
+      "book": "BetOnline.ag",
+      "homePrice": -110,
+      "awayPrice": -110
+    },
+    "oddsBook": "BetOnline.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401920207",
@@ -60515,8 +60910,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "VCU",
+    "marketSpread": -1,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -60525,7 +60920,25 @@
     "espnAwayTeamId": "2670",
     "espnHomeTeamId": "344",
     "startTime": "2026-12-19T20:00:00.000Z",
-    "time": "14:00"
+    "time": "14:00",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": 1,
+        "book": "LowVig.ag",
+        "homePrice": -106,
+        "awayPrice": -106
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": 1,
+      "book": "LowVig.ag",
+      "homePrice": -106,
+      "awayPrice": -106
+    },
+    "oddsBook": "LowVig.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401917957",
@@ -60561,8 +60974,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "James Madison",
+    "marketSpread": -3.5,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -60571,7 +60984,25 @@
     "espnAwayTeamId": "256",
     "espnHomeTeamId": "2572",
     "startTime": "2026-12-19T20:00:00.000Z",
-    "time": "14:00"
+    "time": "14:00",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": 3.5,
+        "book": "LowVig.ag",
+        "homePrice": -104,
+        "awayPrice": -108
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": 3.5,
+      "book": "LowVig.ag",
+      "homePrice": -104,
+      "awayPrice": -108
+    },
+    "oddsBook": "LowVig.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401902286",
@@ -60584,8 +61015,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "Butler",
+    "marketSpread": -10,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -60594,7 +61025,25 @@
     "espnAwayTeamId": "2086",
     "espnHomeTeamId": "59",
     "startTime": "2026-12-19T20:00:00.000Z",
-    "time": "14:00"
+    "time": "14:00",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": 10,
+        "book": "LowVig.ag",
+        "homePrice": -109,
+        "awayPrice": -103
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": 10,
+      "book": "LowVig.ag",
+      "homePrice": -109,
+      "awayPrice": -103
+    },
+    "oddsBook": "LowVig.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401911953",
@@ -60653,8 +61102,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "George Mason",
+    "marketSpread": -5.5,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -60663,7 +61112,25 @@
     "espnAwayTeamId": "119",
     "espnHomeTeamId": "2244",
     "startTime": "2026-12-19T20:30:00.000Z",
-    "time": "14:30"
+    "time": "14:30",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": -5.5,
+        "book": "LowVig.ag",
+        "homePrice": -111,
+        "awayPrice": -101
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": -5.5,
+      "book": "LowVig.ag",
+      "homePrice": -111,
+      "awayPrice": -101
+    },
+    "oddsBook": "LowVig.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401918975",
@@ -60676,8 +61143,8 @@
     "modelFavorite": null,
     "modelSpread": null,
     "modelVersion": null,
-    "marketFavorite": null,
-    "marketSpread": null,
+    "marketFavorite": "SMU",
+    "marketSpread": -6.5,
     "awayML": null,
     "homeML": null,
     "awayScore": null,
@@ -60686,7 +61153,25 @@
     "espnAwayTeamId": "2567",
     "espnHomeTeamId": "2439",
     "startTime": "2026-12-19T20:30:00.000Z",
-    "time": "14:30"
+    "time": "14:30",
+    "marketHistory": [
+      {
+        "capturedAt": "2026-12-18T20:35:58.952Z",
+        "homeHandicap": 6.5,
+        "book": "LowVig.ag",
+        "homePrice": -101,
+        "awayPrice": -111
+      }
+    ],
+    "latestMarket": {
+      "capturedAt": "2026-12-18T20:35:58.952Z",
+      "homeHandicap": 6.5,
+      "book": "LowVig.ag",
+      "homePrice": -101,
+      "awayPrice": -111
+    },
+    "oddsBook": "LowVig.ag",
+    "oddsCapturedAt": "2026-12-18T20:35:58.952Z"
   },
   {
     "id": "espn-401909735",
