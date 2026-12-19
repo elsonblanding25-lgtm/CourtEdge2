@@ -576,16 +576,16 @@
   {
     "team": "Charlotte",
     "espnTeamId": "2429",
-    "gamesPlayed": 10,
-    "offTO": 17.7,
-    "defTOForced": 14.5,
-    "offEFG": 54.7,
-    "defEFGAllowed": 47.6,
-    "offORB": 34.8,
-    "defORBAllowed": 26.2,
-    "offFTR": 37.5,
-    "defFTRAllowed": 32.2,
-    "pace": 67.1
+    "gamesPlayed": 11,
+    "offTO": 17.5,
+    "defTOForced": 15.3,
+    "offEFG": 54.8,
+    "defEFGAllowed": 48,
+    "offORB": 33.9,
+    "defORBAllowed": 26.6,
+    "offFTR": 37,
+    "defFTRAllowed": 31.1,
+    "pace": 66.8
   },
   {
     "team": "Chattanooga",
@@ -4230,16 +4230,16 @@
   {
     "team": "UIC",
     "espnTeamId": "82",
-    "gamesPlayed": 10,
-    "offTO": 17.5,
-    "defTOForced": 24.7,
+    "gamesPlayed": 11,
+    "offTO": 18.1,
+    "defTOForced": 23.9,
     "offEFG": 53.1,
-    "defEFGAllowed": 50.3,
-    "offORB": 33.9,
-    "defORBAllowed": 41.6,
-    "offFTR": 37.8,
-    "defFTRAllowed": 27.6,
-    "pace": 65.5
+    "defEFGAllowed": 50.7,
+    "offORB": 33.6,
+    "defORBAllowed": 40.3,
+    "offFTR": 36.2,
+    "defFTRAllowed": 27.9,
+    "pace": 65.3
   },
   {
     "team": "UL Monroe",
