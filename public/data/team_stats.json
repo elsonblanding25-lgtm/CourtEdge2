@@ -1234,16 +1234,16 @@
   {
     "team": "Gardner-Webb",
     "espnTeamId": "2241",
-    "gamesPlayed": 10,
-    "offTO": 22.4,
-    "defTOForced": 17.9,
-    "offEFG": 47.7,
-    "defEFGAllowed": 60.5,
-    "offORB": 35,
-    "defORBAllowed": 31.9,
-    "offFTR": 37.3,
-    "defFTRAllowed": 49.2,
-    "pace": 66.8
+    "gamesPlayed": 11,
+    "offTO": 21.8,
+    "defTOForced": 17.7,
+    "offEFG": 47.1,
+    "defEFGAllowed": 59.5,
+    "offORB": 35.3,
+    "defORBAllowed": 33.1,
+    "offFTR": 34.6,
+    "defFTRAllowed": 48.1,
+    "pace": 66.3
   },
   {
     "team": "George Mason",
@@ -1752,16 +1752,16 @@
   {
     "team": "Kentucky",
     "espnTeamId": "96",
-    "gamesPlayed": 11,
-    "offTO": 13.7,
-    "defTOForced": 16,
-    "offEFG": 57.2,
-    "defEFGAllowed": 47.4,
-    "offORB": 31.7,
-    "defORBAllowed": 32.1,
-    "offFTR": 27.5,
-    "defFTRAllowed": 28.5,
-    "pace": 67.5
+    "gamesPlayed": 12,
+    "offTO": 13.9,
+    "defTOForced": 15.9,
+    "offEFG": 56.7,
+    "defEFGAllowed": 46.9,
+    "offORB": 32.7,
+    "defORBAllowed": 32.6,
+    "offFTR": 28.2,
+    "defFTRAllowed": 27.1,
+    "pace": 67
   },
   {
     "team": "La Salle",
